@@ -1,5 +1,7 @@
 # douyin-live-url
 
+### 目前暂不推荐使用web ui进行使用，各位若想使用可以自行更改
+
 [![CI](https://github.com/xuyuanzhang1122/douyin-live-url/actions/workflows/ci.yml/badge.svg)](https://github.com/xuyuanzhang1122/douyin-live-url/actions/workflows/ci.yml)
 
 抖音直播分享链接解析工具。它把手机端复制出来的长分享文案、短链或
