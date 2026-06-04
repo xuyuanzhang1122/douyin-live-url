@@ -180,22 +180,3 @@ go test ./...
 cd web
 npm run build
 ```
-
-## 发布
-
-CI 会在 `main` 分支 push 时运行 Go 测试和 Web 构建。
-
-推送 tag 会触发 release workflow：
-
-```powershell
-git tag v0.1.0
-git push origin v0.1.0
-```
-
-Release workflow 会构建：
-
-- Windows amd64 zip
-- Linux amd64 tar.gz
-- macOS arm64 tar.gz
-
-每个 release 包都包含 `dyresolve` 二进制、`README.md` 和 `web/dist`。
